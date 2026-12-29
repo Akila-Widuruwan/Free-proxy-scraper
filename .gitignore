@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Saved proxy results (generated at runtime)
+proxies_*.txt
+proxies_*.json
+
+# Live census artifacts
+country_census.json
+country_working.json
+
+# WorkBuddy workspace data
+.workbuddy-ai/
